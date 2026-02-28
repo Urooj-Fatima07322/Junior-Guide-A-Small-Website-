@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interests & Campus Life — JuniorGuide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">JuniorGuide</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="interests.html" class="active">Interests</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="interests-container">
+    <div class="page-title">
+        <h1>Campus Life & Interests</h1>
+        <p>Discover student clubs, sports teams, and campus activities to make your university experience unforgettable.</p>
+    </div>
+    
+    <!-- Campus Activities Section -->
+    <div class="activities-grid">
+        <!-- Sports -->
+        <div class="activity-card">
+            <div class="activity-image" style="background-image: url('https://student-cms.prd.timeshighereducation.com/sites/default/files/styles/default/public/different_sports.jpg?itok=CW5zK9vp');"></div>
+            <div class="activity-content">
+                <h3>Sports & Athletics</h3>
+                <p>Join our sports teams and stay active. We have cricket, football, basketball, volleyball, badminton, and athletics teams that compete in inter-university tournaments.</p>
+                <div class="activity-tags">
+                    <span class="activity-tag">Cricket</span>
+                    <span class="activity-tag">Football</span>
+                    <span class="activity-tag">Basketball</span>
+                    <span class="activity-tag">Badminton</span>
+                </div>
+                <a href="interests.html" class="join-btn">Join Sports Team</a>
+            </div>
+        </div>
+        
+        <!-- Arts & Culture -->
+        <div class="activity-card">
+            <div class="activity-image" style="background-image: url('https://varthana.com/school/wp-content/uploads/2023/01/B124.jpg');"></div>
+            <div class="activity-content">
+                <h3>Arts & Culture</h3>
+                <p>Express your creativity through music, drama, painting, photography, and dance. Join our cultural events and competitions to showcase your talents.</p>
+                <div class="activity-tags">
+                    <span class="activity-tag">Music</span>
+                    <span class="activity-tag">Drama</span>
+                    <span class="activity-tag">Art</span>
+                    <span class="activity-tag">Photography</span>
+                </div>
+                <a href="interests.html" class="join-btn">Join Arts Society</a>
+            </div>
+        </div>
+        
+        <!-- Tech & Innovation -->
+        <div class="activity-card">
+            <div class="activity-image" style="background-image: url('https://techtour.com/wp-content/uploads/2024/12/0120-deep-tech-1536x1024.png');"></div>
+            <div class="activity-content">
+                <h3>Tech & Innovation</h3>
+                <p>Participate in coding competitions, robotics club, and tech workshops. Build projects and innovate with like-minded students.</p>
+                <div class="activity-tags">
+                    <span class="activity-tag">Coding</span>
+                    <span class="activity-tag">Robotics</span>
+                    <span class="activity-tag">AI</span>
+                    <span class="activity-tag">IoT</span>
+                    <span class="activity-tag">Cyber Security</span>
+                </div>
+                <a href="interests.html" class="join-btn">Join Tech Club</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Committees Section -->
+    <div class="committees-section">
+        <h2>Student Committees & Societies</h2>
+        <div class="committees-grid">
+            <div class="committee-card">
+                <div class="committee-icon"><i class="fas fa-palette"></i></div>
+                <h4>Arts & Media Society</h4>
+                <p>Organizes cultural events, drama competitions, art exhibitions, and manages campus media.</p>
+                <a href="interests.html" class="join-btn">Join Now</a>
+            </div>
+            
+            <div class="committee-card">
+                <div class="committee-icon"><i class="fas fa-laptop-code"></i></div>
+                <h4>Tech Innovation Club</h4>
+                <p>Coding sessions, tech workshops, and project development support.</p>
+                <a href="interests.html" class="join-btn">Join Now</a>
+            </div>
+            
+            <div class="committee-card">
+                <div class="committee-icon"><i class="fas fa-running"></i></div>
+                <h4>Sports Council</h4>
+                <p>Manages all sports activities, organizes tournaments, and coordinates team practices.</p>
+                <a href="interests.html" class="join-btn">Join Now</a>
+            </div>
+            
+            <div class="committee-card">
+                <div class="committee-icon"><i class="fas fa-hands-helping"></i></div>
+                <h4>Community Service</h4>
+                <p>Volunteer for social causes, community outreach programs, and charity events.</p>
+                <a href="interests.html" class="join-btn">Join Now</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Interests Registration Form -->
+    <div class="form-section" id="form">
+        <h2>Register Your Interests</h2>
+        <p style="text-align: center; color: var(--gray); margin-bottom: 30px;">Fill this form to get notifications about activities matching your interests</p>
+        
+        <form action="mailto:juniorguide.activities@gmail.com" method="post" enctype="text/plain">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="semester">Current Semester *</label>
+                    <select id="semester" name="semester" class="form-control" required>
+                        <option value="">Select Semester</option>
+                        <option value="1">1st Semester</option>
+                        <option value="2">2nd Semester</option>
+                        <option value="3">3rd Semester</option>
+                        <option value="4">4th Semester</option>
+                        <option value="5">5th Semester</option>
+                        <option value="6">6th Semester or above</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="department">Department *</label>
+                    <select id="department" name="department" class="form-control" required>
+                        <option value="">Select Department</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Computing">Computing</option>
+                        <option value="Management">Management Science</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label>Your Interests (Select all that apply) *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Sports"> Sports & Athletics
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Arts"> Arts & Culture
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Technology"> Technology & Coding
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Debate"> Debate & Public Speaking
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Volunteering"> Community Service
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="interests" value="Research"> Research & Innovation
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label>Which committees would you like to join?</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="committees" value="Arts Committee"> Arts & Media Committee
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="committees" value="Tech Club"> Tech Innovation Club
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="committees" value="Sports Council"> Sports Council
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="committees" value="Event Team"> Event Management Team
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="skills">Your Skills & Experience</label>
+                    <textarea id="skills" name="skills" class="form-control" placeholder="Tell us about your skills, previous experience, or any special talents..."></textarea>
+                </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i> Submit Interest Form
+            </button>
+            
+            <p class="form-note">We'll contact you with information about upcoming events and activities matching your interests.</p>
+        </form>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>JuniorGuide</h3>
+            <p>Your friendly platform created by seniors to help juniors navigate university life successfully.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/jobs?mcid=7404190489949925376&src=go-pa&trk=sem-ga_campid.23341383018_asid._crid._kw._d.c_tid._n.x_mt._geo.9061357&cid=&gclsrc=aw.ds&gad_source=1&gad_campaignid=23341687389&gbraid=0AAAAAogN_LzNEaDPl2zp3th5hZwNN1WWa&gclid=Cj0KCQiAgbnKBhDgARIsAGCDdlfl1RsGj_Xljx9Ggxx70eVst8hzlMoM-WhoWYW8rBdS1xcFHZMEWKQaAtmREALw_wcB"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subjects.html">Subjects & Study Tips</a></li>
+                <li><a href="interests.html">Interests & Campus Life</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>juniorguide.helpdesk@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+92 300 1234567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Main Campus, Second Floor, Room 75</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025 JuniorGuide.  | Created by Seniors for Juniors</p>
+    </div>
+</footer>
+
+</body>
+</html>

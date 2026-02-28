@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — JuniorGuide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">JuniorGuide</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="interests.html">Interests</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="contact-container">
+    <div class="page-title">
+        <h1>Contact Us</h1>
+        <p>Have questions or need guidance? Reach out to our team of seniors who are here to help you navigate university life.</p>
+    </div>
+    
+    <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-card">
+            <h3><i class="fas fa-paper-plane"></i> Send Us a Message</h3>
+            <form action="mailto:juniorguide.helpdesk@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" class="form-control" placeholder="What is this regarding?" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="department">Your Department</label>
+                    <select id="department" name="department" class="form-control">
+                        <option value="">Select Department</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Computing">Computing</option>
+                        <option value="Management">Management Science</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                
+                <p class="form-note">We typically respond within 24 hours during weekdays.</p>
+            </form>
+        </div>
+        
+        <!-- Contact Information -->
+        <div class="contact-info-card">
+            <h3><i class="fas fa-info-circle"></i> Contact Information</h3>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Email Address</h4>
+                        <p>juniorguide.helpdesk@gmail.com<br>
+                        <small>For general inquiries and support</small></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Phone Number</h4>
+                        <p>+92 300 1234567<br>
+                        <small>Available Mon-Fri, 9 AM - 5 PM</small></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Office Location</h4>
+                        <p>Main Campus, Second Floor<br>
+                        Student Center, Room 75<br>
+                        <small>Walk-in hours: 10 AM - 4 PM</small></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Social Media</h4>
+                        <p>Follow us for updates, tips, and announcements</p>
+                        <div class="social-contact">
+                            <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- FAQ Section -->
+    <div class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> How quickly will I get a response?</h4>
+                <p>Our team aims to respond to all inquiries within 24 hours during weekdays. For urgent matters, please mention "URGENT" in your subject line.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Can I meet a senior in person?</h4>
+                <p>Yes! We have walk-in hours at our office (Student Center, Room 205) from 10 AM to 4 PM, Monday through Friday. No appointment needed.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Is this service free for juniors?</h4>
+                <p>Absolutely! JuniorGuide is a completely free initiative by seniors to help juniors. We don't charge for any guidance, resources, or support.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Can I become a guide as a senior?</h4>
+                <p>Yes! We're always looking for more seniors to join our team. Contact us expressing your interest, and we'll guide you through the process.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>JuniorGuide</h3>
+            <p>Your friendly platform created by seniors to help juniors navigate university life successfully.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/jobs?mcid=7404190489949925376&src=go-pa&trk=sem-ga_campid.23341383018_asid._crid._kw._d.c_tid._n.x_mt._geo.9061357&cid=&gclsrc=aw.ds&gad_source=1&gad_campaignid=23341687389&gbraid=0AAAAAogN_LzNEaDPl2zp3th5hZwNN1WWa&gclid=Cj0KCQiAgbnKBhDgARIsAGCDdlfl1RsGj_Xljx9Ggxx70eVst8hzlMoM-WhoWYW8rBdS1xcFHZMEWKQaAtmREALw_wcB"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subjects.html">Subjects & Study Tips</a></li>
+                <li><a href="interests.html">Interests & Campus Life</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>juniorguide.helpdesk@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+92 300 1234567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Main Campus, Second Floor, Room 75</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025 JuniorGuide.  | Created by Seniors for Juniors</p>
+    </div>
+</footer>
+
+</body>
+</html>
